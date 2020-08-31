@@ -1,0 +1,1 @@
+Explain how the high level architecture of the application looks like within the MVC symfony setup.
